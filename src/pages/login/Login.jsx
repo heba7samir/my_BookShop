@@ -38,7 +38,7 @@ export const Login = () => {
                         <input
                             type="email"
                             placeholder="Enter your email"
-                            className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-red-800"
+                            className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-emerald-500"
                             required
                         />
                     </div>
@@ -52,7 +52,7 @@ export const Login = () => {
                         <input
                             type="password"
                             placeholder="Enter your password"
-                            className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-red-800"
+                            className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-emerald-500"
                             required
                         />
                     </div>
@@ -66,7 +66,7 @@ export const Login = () => {
 
                         <NavLink
                             to="/forgot-password"
-                            className="text-red-800 hover:underline"
+                            className="text-emerald-600 hover:text-emerald-700hover:underline"
                         >
                             Forgot Password?
                         </NavLink>
@@ -75,7 +75,7 @@ export const Login = () => {
 
                     <button
                         type="submit"
-                        className="w-full rounded-xl bg-red-800 py-3 text-white font-medium transition hover:bg-red-900"
+                        className="w-full rounded-xl bg-[#0C463C] py-3 text-white font-medium transition hover:bg-[#08352D]"
                     >
                         Login
                     </button>
@@ -85,7 +85,7 @@ export const Login = () => {
                     Don't have an account?{" "}
                     <NavLink
                         to="/register"
-                        className="text-red-800 font-medium hover:underline"
+                        className="text-emerald-600 hover:text-emerald-700 font-medium hover:underline"
                     >
                         Create Account
                     </NavLink>

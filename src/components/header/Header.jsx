@@ -7,9 +7,12 @@ import { RiShoppingBag3Fill } from "react-icons/ri";
 import { FaUserEdit } from "react-icons/fa";
 import { books } from "../../data/books";
 import { IoIosArrowRoundForward } from "react-icons/io";
+import { useCart } from "../../context/CartContext";
+import { useWishlist } from "../../context/WishlistContext";
 export const Header = ({ isOpen, setIsOpen }) => {
   const [categoryOpen, setCategoryOpen] = useState(false);
-
+  const { cartItems } = useCart();
+  const { wishlistItems } = useWishlist();
   // استخراج التصنيفات بدون تكرار
   const categories = [...new Set(books.map((book) => book.category))];
 
@@ -20,7 +23,7 @@ export const Header = ({ isOpen, setIsOpen }) => {
     }`;
 
   return (
-    <div className="header bg-[#0C463C]/70 fixed w-full h-[80px] z-[100]">
+    <div className="header bg-[#0C463C]/60 fixed w-full h-[65px] z-[100]">
       <div className="container flex justify-between items-center p-4 md:px-8 w-full h-full max-w-none">
         {/* زر فتح/غلق القائمة */}
         <div className="nav relative">
@@ -145,12 +148,26 @@ export const Header = ({ isOpen, setIsOpen }) => {
         {/* Icons */}
         <div className="icons">
           <div className="flex gap-4 text-3xl">
-            <NavLink to="/whishlist">
+          
+            <NavLink to="/whishlist" className="relative">
               <IoHeart className="text-red-500 transition-all duration-300 hover:scale-125 cursor-pointer" />
+
+              {wishlistItems.length > 0 && (
+                <span className="absolute -top-2 -right-2 flex h-5 w-5 items-center justify-center rounded-full bg-slate-100 text-sm font-bold text-red-600">
+                  {wishlistItems.length}
+                </span>
+              )}
             </NavLink>
 
-            <NavLink to="/cart">
-              <RiShoppingBag3Fill className="text-slate-200 transition-all duration-300 hover:scale-125 cursor-pointer" />
+           
+            <NavLink to={"/cart"} className="relative">
+              <RiShoppingBag3Fill className="transition-all duration-300 hover:scale-125 cursor-pointer text-slate-200" />
+
+              {cartItems.length > 0 && (
+                <span className="absolute -top-2 -right-2 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-xs font-bold text-white">
+                  {cartItems.length}
+                </span>
+              )}
             </NavLink>
 
             <NavLink to="/login">

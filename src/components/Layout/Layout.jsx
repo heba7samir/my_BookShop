@@ -9,7 +9,7 @@ export default function Layout() {
         <div className="flex flex-col min-h-screen">
             <Header isOpen={isOpen} setIsOpen={setIsOpen} />
             {/* Content (push down because header is fixed) */}
-            <main className="pt-[72px] flex-1">
+            <main className="pt-[55px] flex-1">
                 <Outlet />
             </main>
 

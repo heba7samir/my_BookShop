@@ -1,4 +1,3 @@
-
 import React from "react";
 import { NavLink } from "react-router-dom";
 import { useCart } from "../context/CartContext";
@@ -6,6 +5,8 @@ import { useCart } from "../context/CartContext";
 export const Cart = () => {
   const {
     cartItems,
+    increaseQuantity,
+    decreaseQuantity,
     removeFromCart,
     clearCart,
     totalPrice,
@@ -47,64 +48,51 @@ export const Cart = () => {
 
         <div className="space-y-6">
 
+
+
           {cartItems.map((item) => (
+            <div key={item.id} className="flex items-center gap-4 border-b py-4">
+              <img src={item.image} alt={item.title} className="w-20 h-28 object-cover rounded-lg" />
 
-            <div
-              key={item.id}
-              className="flex items-center justify-between border rounded-2xl p-5 shadow-sm"
-            >
-
-              <div className="flex gap-6 items-center">
-
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="w-28 h-28 object-cover rounded-lg"
-                />
-
-                <div>
-
-                  <h3 className="text-xl font-semibold">
-                    {item.name}
-                  </h3>
-
-                  <p className="text-gray-500 mt-1">
-                    {item.desc}
-                  </p>
-
-                  <div className="mt-3 flex items-center gap-3">
-
-                    {item.oldPrice ? (
-                      <>
-                        <span className="line-through text-red-600">
-                          {item.oldPrice} EGP
-                        </span>
-
-                        <span className="font-semibold text-lg">
-                          {item.price} EGP
-                        </span>
-                      </>
-                    ) : (
-                      <span className="font-semibold text-lg">
-                        {item.price} EGP
-                      </span>
-                    )}
-
-                  </div>
-
-                </div>
-
+              <div className="flex-1">
+                <h3 className="font-semibold">{item.title}</h3>
+                <p className="text-sm text-gray-500">{item.author}</p>
+                <p className="mt-2 font-bold text-emerald-600">
+                  {item.price} EGP
+                </p>
               </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => decreaseQuantity(item.id)}
+                  className="rounded-lg border px-3 py-1"
+                >
+                  -
+                </button>
+
+                <span className="min-w-[30px] text-center font-semibold">
+                  {item.quantity}
+                </span>
+
+                <button
+                  onClick={() => increaseQuantity(item.id)}
+                  className="rounded-lg border px-3 py-1"
+                >
+                  +
+                </button>
+              </div>
+
+              <p className="w-24 text-right font-bold">
+                {item.price * item.quantity} EGP
+              </p>
 
               <button
                 onClick={() => removeFromCart(item.id)}
-                className="rounded-lg border border-red-700   px-5 py-2 text-red-700  transition hover:bg-red-700 hover:text-white"
+                className="text-red-500 hover:text-red-700"
               >
                 Remove
               </button>
-
             </div>
-
           ))}
 
         </div>

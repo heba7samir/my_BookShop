@@ -5,7 +5,6 @@ const CartContext = createContext();
 export const CartProvider = ({ children }) => {
     const [cartItems, setCartItems] = useState(() => {
         const savedCart = localStorage.getItem("cart");
-
         return savedCart ? JSON.parse(savedCart) : [];
     });
 
@@ -18,13 +17,43 @@ export const CartProvider = ({ children }) => {
         setCartItems((prev) => {
             const exists = prev.find((item) => item.id === product.id);
 
-            if (exists) return prev;
+            if (exists) {
+                return prev.map((item) =>
+                    item.id === product.id
+                        ? { ...item, quantity: item.quantity + 1 }
+                        : item
+                );
+            }
 
-            return [...prev, product];
+            return [...prev, { ...product, quantity: 1 }];
         });
     };
 
-    // Remove Product
+    // Increase quantity
+    const increaseQuantity = (id) => {
+        setCartItems((prev) =>
+            prev.map((item) =>
+                item.id === id
+                    ? { ...item, quantity: item.quantity + 1 }
+                    : item
+            )
+        );
+    };
+
+    // Decrease quantity
+    const decreaseQuantity = (id) => {
+        setCartItems((prev) =>
+            prev
+                .map((item) =>
+                    item.id === id
+                        ? { ...item, quantity: item.quantity - 1 }
+                        : item
+                )
+                .filter((item) => item.quantity > 0)
+        );
+    };
+
+    // Remove Product completely
     const removeFromCart = (id) => {
         setCartItems((prev) =>
             prev.filter((item) => item.id !== id)
@@ -43,17 +72,26 @@ export const CartProvider = ({ children }) => {
 
     // Total Price
     const totalPrice = cartItems.reduce(
-        (total, item) => total + item.price,
+        (total, item) => total + item.price * item.quantity,
+        0
+    );
+
+    // Total items count
+    const totalItems = cartItems.reduce(
+        (total, item) => total + item.quantity,
         0
     );
 
     const value = {
         cartItems,
         addToCart,
+        increaseQuantity,
+        decreaseQuantity,
         removeFromCart,
         clearCart,
         isInCart,
         totalPrice,
+        totalItems,
     };
 
     return (

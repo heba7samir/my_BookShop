@@ -27,7 +27,7 @@ export const BestSeller = () => {
 
           <Link
             to="/shop"
-            className="rounded-full border border-slate-300 px-5 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
+            className="rounded-full border border-slate-300 px-5 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-800 hover:text-slate-200 hover:bg-[#0C463C]"
           >
             View All
           </Link>

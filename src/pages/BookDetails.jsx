@@ -23,7 +23,7 @@ const BookDetails = () => {
 
         <div className="container mx-auto px-5 py-20">
 
-            <div className="grid lg:grid-cols-2 gap-16">
+            <div className="flex flex-col lg:flex-row gap-16">
 
                 <BookGallery book={book} />
 

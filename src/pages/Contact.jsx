@@ -5,7 +5,7 @@ export const Contact = () => {
         <section className="max-w-3xl mx-auto px-6 py-24">
             {/* Title */}
             <div className=" mb-16">
-                <h1 className="text-4xl md:text-5xl font-semibold">
+                <h1 className=" text-4xl md:text-5xl font-bold text-[#0C463C] ">
                     Contact Us
                 </h1>
 

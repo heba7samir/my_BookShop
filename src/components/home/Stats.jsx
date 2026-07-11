@@ -26,9 +26,9 @@ export const Stats = () => {
 
                     <div className="bg-[#EEFCFA] rounded-3xl shadow-md p-8 text-center hover:-translate-y-2 transition duration-300">
 
-                        <PiBookOpenTextLight className="mx-auto text-5xl text-[#2C241D]" />
+                        <PiBookOpenTextLight className="mx-auto text-5xl text-[#23a58f] " />
 
-                        <h2 className="mt-4 text-4xl font-bold text-[#2C241D]">
+                        <h2 className="mt-4 text-4xl font-bold text-slate-700">
                             {totalBooks}+
                         </h2>
 
@@ -42,9 +42,9 @@ export const Stats = () => {
 
                     <div className="bg-[#EEFCFA] rounded-3xl shadow-md p-8 text-center hover:-translate-y-2 transition duration-300">
 
-                        <BiCategory className="mx-auto text-5xl text-[#2C241D]" />
+                        <BiCategory className="mx-auto text-5xl text-violet-500" />
 
-                        <h2 className="mt-4 text-4xl font-bold text-[#2C241D]">
+                        <h2 className="mt-4 text-4xl font-bold text-slate-700">
                             {totalCategories}
                         </h2>
 
@@ -58,9 +58,9 @@ export const Stats = () => {
 
                     <div className="bg-[#EEFCFA] rounded-3xl shadow-md p-8 text-center hover:-translate-y-2 transition duration-300">
 
-                        <FiAward className="mx-auto text-5xl text-[#2C241D]" />
+                        <FiAward className="mx-auto text-5xl text-blue-600" />
 
-                        <h2 className="mt-4 text-4xl font-bold text-[#2C241D]">
+                        <h2 className="mt-4 text-4xl font-bold text-slate-700">
                             {bestSeller}+
                         </h2>
 

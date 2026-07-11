@@ -4,7 +4,7 @@ const BookGallery = ({ book }) => {
 
     return (
 
-        <div className="sticky top-28">
+        <div className="lg:sticky top-28">
 
             <img
 

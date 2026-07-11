@@ -25,7 +25,7 @@ const BookCard = ({ book }) => {
             addToCart(book);
         }
 
-        navigate("/cart");
+        // navigate("/cart");
     };
     const { addToWishlist, isInWishlist } = useWishlist();
     const handleWishlist = (e) => {
@@ -35,7 +35,7 @@ const BookCard = ({ book }) => {
         if (!isInWishlist(book.id)) {
             addToWishlist(book);
         }
-        navigate("/whishlist")
+        // navigate("/whishlist")
     };
     return (
         <Link

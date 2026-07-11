@@ -100,12 +100,7 @@ export const Categories = () => {
                         </p>
                       </div>
             
-                      <Link
-                        to="/shop"
-                        className="rounded-full border border-slate-300 px-5 py-2 text-sm font-medium text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
-                      >
-                        View All
-                      </Link>
+                    
                     </div>
             <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 {categories.map((category) => (

@@ -9,7 +9,7 @@ import { Contact } from './pages/Contact'
 import  Whishlist  from './pages/Whishlist'
 import { Cart } from './pages/Cart'
 import { Login } from './pages/login/Login'
-import { Register } from './pages/login/Register'
+import  Register  from './pages/login/Register'
 import  BookDetails  from "./pages/BookDetails"
 import { CategoryPage } from './pages/CategoryPage'
 import { Return } from './pages/Return'

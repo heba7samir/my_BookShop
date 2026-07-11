@@ -7,7 +7,7 @@ export const Hero = () => {
         <div className="main flex flex-col relative py-2">
         <div className="hero flex flex-row gap-8  bg-[#EEFCFA] overflow-hidden">
             {/* الجزءالشمال الخاص بالكلام */}
-            <div className="left_section pt-8 pl-6 flex flex-1 flex-col gap-4 justify-center">
+            <div className="left_section pt-8 pl-6 flex flex-1 flex-col gap-2 justify-center ">
                 <div className="text flex flex-col gap-6">
                     <div className="text_one flex flex-col">
                         <p className='text-slate-800 font-bold text-xl lg:text-4xl'>Discover Yours.</p>
@@ -24,10 +24,7 @@ export const Hero = () => {
                         className={`bg-[#0E233D] px-6 py-3 md:px-12 md:py-4 rounded-2xl text-white uppercase  border-2 border-[#91969c] hover:bg-[#133053] `}>
                         Shop Now
                     </NavLink>
-                    {/* <NavLink to={"/bookshop"}
-                        className={`bg-[#0E233D] px-6 py-3 md:px-12 md:py-4  rounded-2xl text-white uppercase border-2 border-[#91969c] hover:bg-[#133053]`}>
-                        browse books
-                    </NavLink> */}
+                    
 
                 </div>
 
