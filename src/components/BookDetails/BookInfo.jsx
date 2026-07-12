@@ -109,7 +109,7 @@ const BookInfo = ({ book }) => {
                 </button> */}
                 <button
                                                 onClick={handleWishlist}
-                    className={`rounded-xl border-xl px-6  hover:bg-red-500 hover:text-white transition
+                    className={`rounded-xl border-xl px-6  hover:bg-red-500 hover:text-white transition-all duration-500
                                    ${isInWishlist(book.id)
                         ? "bg-red-500 text-white hover:bg-red-700"
                                                         : "bg-white/10 hover:bg-red-700 hover:text-white"}`}

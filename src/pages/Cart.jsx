@@ -26,7 +26,7 @@ export const Cart = () => {
 
         <NavLink
           to="/shop"
-          className="rounded-xl bg-red-800 px-8 py-3 text-white transition hover:bg-red-900"
+          className="rounded-xl bg-[#D97706] px-8 py-3 text-white transition hover:bg-[#B45309]"
         >
           Continue Shopping
         </NavLink>
@@ -88,7 +88,7 @@ export const Cart = () => {
 
               <button
                 onClick={() => removeFromCart(item.id)}
-                className="text-red-500 hover:text-red-700"
+                className="text-[#D97706] hover:text-[#B45309]"
               >
                 Remove
               </button>
@@ -117,13 +117,13 @@ export const Cart = () => {
 
             <NavLink
               to="/shop"
-              className="rounded-xl border border-red-800 py-3 text-center font-medium transition hover:bg-red-900  hover:text-white"
+              className="rounded-xl border border-[#0b755b] py-3 text-center font-medium transition hover:border-[#0d9e7a] hover:text-[#0d9e7a]"
             >
               Continue Shopping
             </NavLink>
 
             <NavLink to={"/checkout"}
-              className="rounded-xl bg-red-800  py-3 text-white text-center font-medium transition hover:bg-red-900"
+              className="rounded-xl bg-[#0b755b]  py-3 text-white text-center font-medium transition hover:bg-[#0d9e7a]"
             >
               Check Out
             </NavLink>

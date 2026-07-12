@@ -7,7 +7,7 @@ export const Checkout = () => {
     return (
         <section className="max-w-7xl mx-auto px-6 py-20">
 
-            <h1 className="text-4xl font-bold mb-12">
+            <h1 className="text-4xl font-bold mb-12 text-[#0C463C]">
                 Checkout
             </h1>
 
@@ -33,7 +33,7 @@ export const Checkout = () => {
                                 <input
                                     type="text"
                                     placeholder="John"
-                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                                 />
                             </div>
 
@@ -45,7 +45,7 @@ export const Checkout = () => {
                                 <input
                                     type="text"
                                     placeholder="Doe"
-                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                                 />
                             </div>
 
@@ -59,7 +59,7 @@ export const Checkout = () => {
                             <input
                                 type="email"
                                 placeholder="example@email.com"
-                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                             />
                         </div>
 
@@ -71,7 +71,7 @@ export const Checkout = () => {
                             <input
                                 type="tel"
                                 placeholder="+20 10xxxxxxxx"
-                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                             />
                         </div>
 
@@ -83,7 +83,7 @@ export const Checkout = () => {
                             <input
                                 type="text"
                                 placeholder="Street Address"
-                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                             />
                         </div>
 
@@ -97,7 +97,7 @@ export const Checkout = () => {
                                 <input
                                     type="text"
                                     placeholder="Cairo"
-                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                                 />
                             </div>
 
@@ -109,7 +109,7 @@ export const Checkout = () => {
                                 <input
                                     type="text"
                                     placeholder="12345"
-                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-red-700"
+                                    className="w-full rounded-xl border px-4 py-3 outline-none focus:border-[#0b755b]"
                                 />
                             </div>
 
@@ -123,7 +123,7 @@ export const Checkout = () => {
                             <textarea
                                 rows="5"
                                 placeholder="Write any additional notes..."
-                                className="w-full rounded-xl border px-4 py-3 outline-none resize-none focus:border-red-700"
+                                className="w-full rounded-xl border px-4 py-3 outline-none resize-none focus:border-[#0b755b]"
                             />
                         </div>
 
@@ -209,7 +209,7 @@ export const Checkout = () => {
                     </div>
 
                     <button
-                        className="w-full mt-8 rounded-xl bg-red-800 py-4 text-white font-semibold transition hover:bg-red-900"
+                        className="w-full mt-8 rounded-xl bg-[#0b755b]  py-4 text-white font-semibold transition hover:bg-[#0d9e7a]"
                     >
                         Place Order
                     </button>

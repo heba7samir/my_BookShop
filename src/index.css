@@ -1,15 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+.font-hero{
+   font-family: "Cairo", sans-serif;
+}
 body{
 
-  /* font-family: "Merriweather", serif; */
+
   font-family:"Montserrat", sans-serif;
+   font-family: "Cairo", sans-serif;
  
 
 
 }
-h1{
+/* h1{
   font-family: "Playfair Display", serif;
-}
+} */
 

@@ -15,6 +15,7 @@ import { CategoryPage } from './pages/CategoryPage'
 import { Return } from './pages/Return'
 import { TermsOfUse } from './pages/TermsOfUse'
 import { Checkout } from './pages/CheckOut'
+import UserProfile from './pages/UserProfile'
 
 export const App = () => {
   const Routing = createBrowserRouter(
@@ -51,6 +52,9 @@ export const App = () => {
           },
           {
             path: "register", element: <Register />
+          },
+          {
+            path: "userprofile", element: <UserProfile />
           },
           {
             path: "return", element: <Return />
