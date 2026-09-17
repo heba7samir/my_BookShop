@@ -86,95 +86,119 @@ const categoryData = {
 const categories = [...new Set(books.map(book => book.category))];
 export const Categories = () => {
     return (
-        <section className="px-6 py-20 bg-[#EEFCFA]">
-            <div className="mb-10 flex items-center justify-between">
-                      <div>
-                        <p className="text-sm font-semibold uppercase tracking-wider text-emerald-600">
-                         Categories
-                        </p>
-                        <h2 className="mt-2 text-3xl font-bold text-slate-900">
-                          Our Categories Books
-                        </h2>
-                        <p className="mt-2 text-slate-600">
-                        Browse books by category and find the stories that match your interests.
-                        </p>
-                      </div>
-            
-                    
-                    </div>
-            <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                {categories.map((category) => (
+       <section className="bg-[#EEFCFA] px-4 py-16 sm:px-6 sm:py-20">
+    <div className="mb-8 flex items-center justify-between sm:mb-10">
+        <div>
+            <div className="flex items-center gap-2">
+                <span className="h-1 w-6 rounded-full bg-emerald-500"></span>
 
-                    <Link
-                        to={`/category/${category}`}
-                        key={category}
-                        className="group"
-                    >
+                <p className="text-xs font-bold uppercase tracking-[0.15em] text-emerald-600 sm:text-sm">
+                    Categories
+                </p>
+            </div>
+
+            <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
+                Our Categories Books
+            </h2>
+
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
+                Browse books by category and find the stories that match your interests.
+            </p>
+        </div>
+    </div>
+
+    <div className="mt-10 grid grid-cols-2 gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-8">
+
+        {categories.map((category) => (
+            <Link
+                to={`/category/${category}`}
+                key={category}
+                className="group"
+            >
+                <div
+                    className={`
+                        ${categoryData[category]?.color}
+                        rounded-2xl
+                        p-4
+                        transition-all
+                        duration-500
+                        hover:-translate-y-3
+                        hover:shadow-xl
+                        sm:rounded-3xl
+                        sm:p-6
+                        lg:p-8
+                    `}
+                >
+
+                    {/* Top */}
+                    <div className="flex items-start justify-between">
 
                         <div
-                            className={`${categoryData[category]?.color}
-rounded-3xl
-p-8
-transition-all
-duration-500
-hover:-translate-y-3
-hover:shadow-xl`}
+                            className="
+                                text-3xl
+                                transition
+                                duration-500
+                                group-hover:scale-125
+                                sm:text-4xl
+                                lg:text-5xl
+                            "
                         >
-
-                            <div className="flex justify-between items-start">
-
-                                <div
-                                    className="text-5xl 
-transition
-duration-500
-group-hover:scale-125"
-                                >
-
-                                    {categoryData[category]?.icon}
-
-                                </div>
-
-                                <FiArrowRight
-                                    className="
-text-2xl
-opacity-0
-translate-x-2
-transition-all
-duration-500
-group-hover:opacity-100
-group-hover:translate-x-0"
-                                />
-
-                            </div>
-
-                            <h3 className="mt-8 text-2xl font-bold text-slate-600">
-
-                                {category}
-
-                            </h3>
-
-                            <p className="mt-2 text-gray-500">
-
-                                {
-
-                                    books.filter(
-
-                                        book => book.category === category
-
-                                    ).length
-
-                                }
-
-                                Books
-
-                            </p>
-
+                            {categoryData[category]?.icon}
                         </div>
 
-                    </Link>
+                        <FiArrowRight
+                            className="
+                                text-lg
+                                text-slate-500
+                                opacity-70
+                                transition-all
+                                duration-500
+                                group-hover:translate-x-1
+                                group-hover:opacity-100
+                                sm:text-2xl
+                            "
+                        />
 
-                ))}
-            </div>
-            </section>
+                    </div>
+
+                    {/* Category Name */}
+                    <h3
+                        className="
+                            mt-5
+                            text-lg
+                            font-bold
+                            leading-tight
+                            text-slate-700
+                            sm:mt-7
+                            sm:text-xl
+                            lg:mt-8
+                            lg:text-2xl
+                        "
+                    >
+                        {category}
+                    </h3>
+
+                    {/* Number of Books */}
+                    <p
+                        className="
+                            mt-2
+                            text-xs
+                            text-slate-500
+                            sm:text-sm
+                        "
+                    >
+                        {
+                            books.filter(
+                                (book) => book.category === category
+                            ).length
+                        }{" "}
+                        Books
+                    </p>
+
+                </div>
+            </Link>
+        ))}
+    </div>
+</section>
     )
 };

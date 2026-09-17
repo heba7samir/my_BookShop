@@ -8,6 +8,7 @@ import {books} from "../data/books";
 export const Home = () => {
     return (
         <>
+  
             <Hero />
             <Stats/>
             <Categories />
